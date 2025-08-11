@@ -1,0 +1,16 @@
+{
+  "name": "vanessa",
+  "version": "1.0.0",
+  "description": "mi primera pagina en node",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+      "start": "node index.js",
+  "dev": "nodemon index.js"
+  },
+  "author": "vanessa barraza",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
